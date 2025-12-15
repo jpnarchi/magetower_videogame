@@ -1,260 +1,260 @@
-# 🏰 Torre del Mago: Rescata a la Princesa
+# 🏰 Mage Tower: Rescue the Princess
 
-Un juego de plataformas de acción 2D donde juegas como un mago hábil en una misión para rescatar a una princesa de una torre malvada. ¡Navega a través de 4 niveles desafiantes, recolecta gemas, mejora tus habilidades y domina el arte de la magia de bolas de fuego!
+A 2D action platformer game where you play as a skilled mage on a mission to rescue a princess from an evil tower. Navigate through 4 challenging levels, collect gems, upgrade your abilities, and master the art of fireball magic!
 
-![Vista Previa del Juego](game/assets/Map1.jpg)
+![Game Preview](game/assets/Map1.jpg)
 
-## 🎮 Características del Juego
+## 🎮 Game Features
 
-- **4 Niveles Únicos** con temas y desafíos distintivos
-- **Generación Procedural de Niveles** para mayor rejugabilidad
-- **Sistema de Combate** con magia de bolas de fuego y mecánicas de tiempo de espera
-- **Sistema de Tienda** con mejoras significativas (salud, velocidad de bola de fuego)
-- **Sistema de Audio Completo** con música de niveles y efectos de sonido
-- **Integración con Base de Datos MySQL** con autenticación de usuarios y estadísticas
-- **Animación de Sprites Profesional** con estética de arte pixelado
-- **Sistema de Recolección de Corazones** para restauración de salud
-- **Recolección de Gemas** para moneda de la tienda
-- **IA Avanzada de Enemigos** (enemigos básicos duendes, minotauros, generadores de barriles)
+- **4 Unique Levels** with distinctive themes and challenges
+- **Procedural Level Generation** for enhanced replayability
+- **Combat System** with fireball magic and cooldown mechanics
+- **Shop System** with significant upgrades (health, fireball speed)
+- **Complete Audio System** with level music and sound effects
+- **MySQL Database Integration** with user authentication and statistics
+- **Professional Sprite Animation** with pixel art aesthetic
+- **Heart Collection System** for health restoration
+- **Gem Collection** for shop currency
+- **Advanced Enemy AI** (basic goblin enemies, minotaurs, barrel generators)
 
-## 🚀 Inicio Rápido
+## 🚀 Quick Start
 
-### Requisitos Previos
+### Prerequisites
 
-Asegúrate de tener lo siguiente instalado en tu computadora:
+Make sure you have the following installed on your computer:
 
-- **Node.js** (versión 14 o superior) - [Descargar aquí](https://nodejs.org/)
-- **MySQL** (versión 8.0 o superior) - [Descargar aquí](https://dev.mysql.com/downloads/)
-- **Git** - [Descargar aquí](https://git-scm.com/)
-- **Navegador Web** (Chrome, Firefox, Safari, o Edge)
+- **Node.js** (version 14 or higher) - [Download here](https://nodejs.org/)
+- **MySQL** (version 8.0 or higher) - [Download here](https://dev.mysql.com/downloads/)
+- **Git** - [Download here](https://git-scm.com/)
+- **Web Browser** (Chrome, Firefox, Safari, or Edge)
 
-### Instalación
+### Installation
 
-1. **Clonar el repositorio:**
+1. **Clone the repository:**
    ```bash
    git clone https://github.com/PaoloZesatiTec/Equipo-1.git
    cd Equipo-1
    ```
 
-2. **Instalar dependencias:**
+2. **Install dependencies:**
    ```bash
    npm install
    ```
 
-3. **Configurar Base de Datos MySQL:**
-   
-   **Opción A: Usar script SQL proporcionado**
+3. **Configure MySQL Database:**
+
+   **Option A: Use provided SQL script**
    ```bash
-   # Iniciar servicio MySQL
+   # Start MySQL service
    mysql -u root -p
-   
-   # Crear base de datos y tablas (ejecutar los comandos SQL de tu configuración de base de datos debes de configurar tus contraseñas dentro del app.js que estan en servidor y fuera)
+
+   # Create database and tables (run SQL commands from your database configuration - you must configure your passwords in app.js located in servidor and outside)
    CREATE DATABASE mage_tower;
    USE mage_tower;
-   
-   # Crear tablas de usuario según sea necesario para autenticación
+
+   # Create user tables as needed for authentication
    ```
 
-   **Opción B: El juego creará las tablas automáticamente cuando te registres por primera vez**
+   **Option B: The game will automatically create tables when you register for the first time**
 
-4. **Configurar Conexión a Base de Datos:**
-   - Actualizar credenciales de base de datos en `app.js` y `Servidor/app.js` si es necesario
-   - La conexión predeterminada asume MySQL ejecutándose en localhost:3000
+4. **Configure Database Connection:**
+   - Update database credentials in `app.js` and `Servidor/app.js` if necessary
+   - Default connection assumes MySQL running on localhost:3000
 
-5. **Iniciar el Servidor del Juego:**
+5. **Start the Game Server:**
    ```bash
    node app.js
    ```
 
-6. **Abrir tu Navegador:**
-   - Navegar a `http://localhost:3000`
-   - Deberías ver la pantalla de inicio de sesión/registro
+6. **Open your Browser:**
+   - Navigate to `http://localhost:3000`
+   - You should see the login/registration screen
 
-## 🎯 Cómo Jugar
+## 🎯 How to Play
 
-### Empezando
+### Getting Started
 
-1. **Crear Cuenta**: Registrarse con nombre de usuario y contraseña
-2. **Iniciar Sesión**: Usar tus credenciales para acceder al juego
-3. **Iniciar Juego**: Hacer clic en "Iniciar Juego" desde el menú principal
+1. **Create Account**: Register with username and password
+2. **Log In**: Use your credentials to access the game
+3. **Start Game**: Click "Start Game" from the main menu
 
-### Controles
+### Controls
 
-| Tecla | Acción |
+| Key | Action |
 |-------|--------|
-| `A` / `D` | Moverse izquierda/derecha |
-| `W` / `S` | Subir/bajar escaleras |
-| `Espacio` | Saltar |
-| `E` | Lanzar Bola de Fuego |
-| `P` | Pausar juego |
-| `Q` | Salir al menú (cuando está pausado) |
+| `A` / `D` | Move left/right |
+| `W` / `S` | Climb/descend stairs |
+| `Space` | Jump |
+| `E` | Launch Fireball |
+| `P` | Pause game |
+| `Q` | Exit to menu (when paused) |
 
-### Controles de la Tienda
-| Tecla | Acción |
+### Shop Controls
+| Key | Action |
 |-------|--------|
-| `W` / `S` | Navegar artículos de la tienda |
-| `Espacio` | Comprar/Continuar |
+| `W` / `S` | Navigate shop items |
+| `Space` | Purchase/Continue |
 
-### Mecánicas de Juego
+### Game Mechanics
 
-#### Sistema de Combate
-- **Magia de Bola de Fuego**: Tu ataque principal con un temporizador de tiempo de espera
-- **Tiempo de Espera**: 10 segundos (reducible a 7 segundos con mejoras)
-- **Objetivos**: Enemigos, barriles y objetos destructibles
+#### Combat System
+- **Fireball Magic**: Your primary attack with a cooldown timer
+- **Cooldown**: 10 seconds (reducible to 7 seconds with upgrades)
+- **Targets**: Enemies, barrels, and destructible objects
 
-#### Sistema de Salud
-- **Vidas Iniciales**: 2 vidas
-- **Vidas Máximas**: 5 vidas (con mejoras)
-- **Invulnerabilidad**: Período de gracia de 2 segundos después de recibir daño
-- **Recolección de Corazones**: Restaurar 1 vida (solo cuando falte salud)
+#### Health System
+- **Starting Lives**: 2 lives
+- **Maximum Lives**: 5 lives (with upgrades)
+- **Invulnerability**: 2-second grace period after taking damage
+- **Heart Collection**: Restore 1 life (only when health is missing)
 
-#### Moneda y Mejoras
-- **Gemas**: Recolectar gemas a lo largo de los niveles para moneda de la tienda
-- **Acceso a la Tienda**: Disponible después de morir antes de reaparecer
-- **Tipos de Mejoras**:
-  - **Mejora de Vida Nivel 1**: Aumentar vidas máximas a 3 (Costo: gemas)
-  - **Mejora de Vida Nivel 2**: Aumentar vidas máximas a 4 (Costo: gemas) 
-  - **Mejora de Vida Nivel 3**: Aumentar vidas máximas a 5 (Costo: gemas)
-  - **Bola de Fuego Rápida**: Reducir tiempo de espera de 10s a 7s (Costo: gemas)
-  - **Continuar**: Regresar al Nivel 1 con mejoras actuales
+#### Currency and Upgrades
+- **Gems**: Collect gems throughout levels for shop currency
+- **Shop Access**: Available after dying before respawning
+- **Upgrade Types**:
+  - **Life Upgrade Level 1**: Increase maximum lives to 3 (Cost: gems)
+  - **Life Upgrade Level 2**: Increase maximum lives to 4 (Cost: gems)
+  - **Life Upgrade Level 3**: Increase maximum lives to 5 (Cost: gems)
+  - **Fast Fireball**: Reduce cooldown from 10s to 7s (Cost: gems)
+  - **Continue**: Return to Level 1 with current upgrades
 
-### Progresión de Niveles
+### Level Progression
 
-#### Nivel 1: Reino del Bosque 🌲
-- **Tema**: Ambiente de bosque natural
-- **Enemigos**: Enemigos básicos y generación moderada de barriles
-- **Enfoque**: Aprender mecánicas básicas y movimiento
+#### Level 1: Forest Realm 🌲
+- **Theme**: Natural forest environment
+- **Enemies**: Basic enemies and moderate barrel generation
+- **Focus**: Learn basic mechanics and movement
 
-#### Nivel 2: Reino del Cielo ☁️
-- **Tema**: Ambiente de cielo lleno de nubes
-- **Enemigos**: Dificultad aumentada con minotauros
-- **Enfoque**: Dominio del combate y gestión de enemigos
+#### Level 2: Sky Realm ☁️
+- **Theme**: Cloud-filled sky environment
+- **Enemies**: Increased difficulty with minotaurs
+- **Focus**: Combat mastery and enemy management
 
-#### Nivel 3: Reino Volcánico 🌋
-- **Tema**: Ambiente volcánico oscuro
-- **Enemigos**: Alta densidad de enemigos con patrones desafiantes
-- **Enfoque**: Plataformeo avanzado y cronometraje
+#### Level 3: Volcanic Realm 🌋
+- **Theme**: Dark volcanic environment
+- **Enemies**: High enemy density with challenging patterns
+- **Focus**: Advanced platforming and timing
 
-#### Nivel 4: Torre Final 🏰
-- **Tema**: Torre del mago malvado con estética de lava fundida
-- **Peligro Especial**: ¡Lava que sube (muerte instantánea!)
-- **Objetivo**: Alcanzar a la princesa para completar el juego
+#### Level 4: Final Tower 🏰
+- **Theme**: Evil mage tower with molten lava aesthetic
+- **Special Hazard**: Rising lava (instant death!)
+- **Objective**: Reach the princess to complete the game
 
-### Tipos de Enemigos
+### Enemy Types
 
-- **Enemigos Básicos**: Enemigos duendes terrestres - evitar o derrotar con bolas de fuego
-- **Minotauros**: Enemigos más fuertes que te embisten cuando te ven
-- **Barriles Rodantes**: Peligros proyectiles que caen desde arriba - ¡salta sobre ellos!
+- **Basic Enemies**: Ground-based goblin enemies - avoid or defeat with fireballs
+- **Minotaurs**: Stronger enemies that charge at you when they see you
+- **Rolling Barrels**: Projectile hazards that fall from above - jump over them!
 
-### Consejos para el Éxito
+### Tips for Success
 
-1. **Recolectar Todo**: Las gemas son esenciales para las mejoras de fireballs y vidas
-2. **Gestionar Tiempos de Espera**: Cronometrar el uso de bolas de fuego estratégicamente
-3. **Usar Escaleras**: El movimiento vertical es clave para evitar enemigos
-4. **Guardar Corazones**: Solo recoger corazones cuando falten vidas (ya que sino no se agregan las vidas)
-5. **Mejorar Sabiamente**: Las mejoras de vida proporcionan el mayor valor de supervivencia
-6. **Aprender Patrones**: Los movimientos de los enemigos son predecibles - usar esto a tu favor
-7. **Pausar Cuando Sea Necesario**: Usar P para pausar y planear tu próximo movimiento o regresar al menu
+1. **Collect Everything**: Gems are essential for fireball and life upgrades
+2. **Manage Cooldowns**: Time fireball usage strategically
+3. **Use Stairs**: Vertical movement is key to avoiding enemies
+4. **Save Hearts**: Only collect hearts when lives are missing (otherwise they won't add lives)
+5. **Upgrade Wisely**: Life upgrades provide the greatest survival value
+6. **Learn Patterns**: Enemy movements are predictable - use this to your advantage
+7. **Pause When Needed**: Use P to pause and plan your next move or return to menu
 
-### Experiencia de Audio
+### Audio Experience
 
-El juego cuenta con un sistema de audio completo:
-- **Música de Niveles**: Temas únicos para cada nivel que se repiten sin problemas
-- **Efectos de Sonido**: Sonidos de salto, lanzamiento de bolas de fuego, daño recibido, y más
-- **Audio Dinámico**: La música cambia entre niveles y visitas a la tienda
-- **Control de Volumen**: Niveles de audio optimizados para el juego
+The game features a complete audio system:
+- **Level Music**: Unique themes for each level that loop seamlessly
+- **Sound Effects**: Jump sounds, fireball launches, damage received, and more
+- **Dynamic Audio**: Music changes between levels and shop visits
+- **Volume Control**: Optimized audio levels for gameplay
 
-## 🛠️ Solución de Problemas
+## 🛠️ Troubleshooting
 
-### Problemas Comunes
+### Common Issues
 
-**El juego no inicia:**
-- Asegurar que Node.js esté instalado: `node --version`
-- Verificar si el puerto 3000 está disponible: `lsof -ti:3000`
-- Matar cualquier proceso en el puerto 3000: `lsof -ti:3000 | xargs kill -9`
+**Game won't start:**
+- Ensure Node.js is installed: `node --version`
+- Check if port 3000 is available: `lsof -ti:3000`
+- Kill any processes on port 3000: `lsof -ti:3000 | xargs kill -9`
 
-**Errores de conexión a base de datos:**
-- Verificar que MySQL esté ejecutándose: `mysql -u root -p`
-- Revisar credenciales de base de datos en archivos de configuración
-- Asegurar que la base de datos exista y sea accesible
+**Database connection errors:**
+- Verify MySQL is running: `mysql -u root -p`
+- Review database credentials in configuration files
+- Ensure database exists and is accessible
 
-**Audio no se reproduce:**
-- Hacer clic en cualquier lugar de la página para habilitar audio (requerimiento del navegador)
-- Verificar configuraciones de audio del navegador
-- Asegurar que los archivos de audio estén presentes en `game/assets/Music/`
+**Audio not playing:**
+- Click anywhere on the page to enable audio (browser requirement)
+- Check browser audio settings
+- Ensure audio files are present in `game/assets/Music/`
 
-**Problemas de rendimiento:**
-- Cerrar otras pestañas del navegador para liberar memoria
-- Probar un navegador diferente (Chrome recomendado)
-- Verificar recursos del sistema
+**Performance issues:**
+- Close other browser tabs to free memory
+- Try a different browser (Chrome recommended)
+- Check system resources
 
-### Comandos de Terminal
+### Terminal Commands
 
 ```bash
-# Iniciar el juego
+# Start the game
 node app.js
 
-# Matar procesos en el puerto 3000
+# Kill processes on port 3000
 lsof -ti:3000 | xargs kill -9
 
-# Verificar versión de Node.js
+# Check Node.js version
 node --version
 
-# Verificar conexión MySQL
+# Verify MySQL connection
 mysql -u root -p
 ```
 
-## 🏗️ Arquitectura Técnica
+## 🏗️ Technical Architecture
 
-### Stack Tecnológico
+### Technology Stack
 - **Frontend**: HTML5 Canvas, JavaScript ES6+
-- **Backend**: Node.js con Express
-- **Base de Datos**: MySQL 8.0+
-- **Audio**: Web Audio API con soporte MP3
-- **Gráficos**: Canvas 2D con sistema de animación de sprites
+- **Backend**: Node.js with Express
+- **Database**: MySQL 8.0+
+- **Audio**: Web Audio API with MP3 support
+- **Graphics**: Canvas 2D with sprite animation system
 
-### Estructura del Proyecto
+### Project Structure
 ```
 Equipo-1/
 ├── game/
-│   ├── assets/          # Sprites, audio, fondos
-│   ├── html/           # Archivos HTML del juego
-│   └── js/             # Lógica del juego y sistemas
-├── Servidor/           # Configuración del servidor
-├── GDD/               # Documento de Diseño del Juego
-└── app.js             # Archivo principal del servidor
+│   ├── assets/          # Sprites, audio, backgrounds
+│   ├── html/           # Game HTML files
+│   └── js/             # Game logic and systems
+├── Servidor/           # Server configuration
+├── GDD/               # Game Design Document
+└── app.js             # Main server file
 ```
 
-## 🎵 Créditos de Audio
+## 🎵 Audio Credits
 
-El juego cuenta con música original y efectos de sonido:
-- Música de fondo de niveles (4 pistas únicas)
-- Música de la tienda
-- Efectos de sonido (salto, bola de fuego, daño, etc.)
-- Sistema de cambio de audio dinámico
+The game features original music and sound effects:
+- Level background music (4 unique tracks)
+- Shop music
+- Sound effects (jump, fireball, damage, etc.)
+- Dynamic audio switching system
 
-## 🚦 Estado del Juego
+## 🚦 Game Status
 
-**Versión Actual**: Funcionalidad Completa ✅
-- ✅ 4 niveles completos con temas únicos
-- ✅ Sistemas completos de combate y mejoras
-- ✅ Sistema de audio completo
-- ✅ Integración de base de datos con cuentas de usuario
-- ✅ Animaciones de sprites profesionales
-- ✅ Física robusta y detección de colisiones
+**Current Version**: Full Functionality ✅
+- ✅ 4 complete levels with unique themes
+- ✅ Complete combat and upgrade systems
+- ✅ Full audio system
+- ✅ Database integration with user accounts
+- ✅ Professional sprite animations
+- ✅ Robust physics and collision detection
 
-## 👥 Equipo de Desarrollo
+## 👥 Development Team
 
-- **Paolo Zesati** - Desarrollador
-- **Efren Chavez** - Desarrollador
-- **Juan Pablo Narchi** - Desarrollador
+- **Paolo Zesati** - Developer
+- **Efren Chavez** - Developer
+- **Juan Pablo Narchi** - Developer
 
-## 📄 Licencia
+## 📄 License
 
-Este proyecto está desarrollado con fines educativos.
+This project was developed for educational purposes.
 
 ---
 
-**¿Listo para rescatar a la princesa? ¡Comienza tu aventura ahora!** 🏰✨
+**Ready to rescue the princess? Start your adventure now!** 🏰✨
 
-Para soporte técnico o preguntas, por favor consulta la sección de solución de problemas o revisa el Documento de Diseño del Juego en la carpeta `GDD/`.
+For technical support or questions, please consult the troubleshooting section or review the Game Design Document in the `GDD/` folder.
